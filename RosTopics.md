@@ -14,7 +14,7 @@ Operate the HSR by subscribing and publishing ROS topics in the table below.
 | 1  | /hsrb/command_ve<br>locity | ROS ⇒ | geometry_msgs/<br>Twist | To move Base (base_footprint) of Robot |
 | 2  | /hsrb/head_trajector<br>y_controller/command | ROS ⇒ | trajectory_msgs/<br>JointTrajectory | To move Head <br>(head_pan_joint, head_tilt_joint) |
 | 3  | /hsrb/arm_trajectory<br>_controller/command | ROS ⇒ | trajectory_msgs/<br>JointTrajectory | To move Arm <br>(arm_lift_joint, arm_flex_joint, arm_roll_joint,<br> wrist_flex_joint, wrist_roll_joint) |
-| 4  | ~~/hsrb/gripper_trajec<br>tory_controller/comm<br>and~~<br>/hsrb/gripper_controller/command | ROS ⇒ | trajectory_msgs/<br>JointTrajectory | To move Gripper <br>(hand_l_proximal_joint, hand_r_proximal_joint) |
+| 4  | ~~/hsrb/gripper_trajec<br>tory_controller/command~~<br>/hsrb/gripper_controller/command | ROS ⇒ | trajectory_msgs/<br>JointTrajectory | To move Gripper <br>(hand_l_proximal_joint, hand_r_proximal_joint) |
 | 5  | /hsrb/joint_states | SIGVerse ⇒ | sensor_msgs/<br>JointState | State of joints |
 | 6  | /hsrb/base_scan | SIGVerse ⇒ | sensor_msgs/<br>LaserScan | Value of Laser range sensor |
 | 7  | /hsrb/head_rgbd_sens<br>or/rgb/image_raw | SIGVerse ⇒ | sensor_msgs/<br>Image | Image of Xtion rgb camera |
